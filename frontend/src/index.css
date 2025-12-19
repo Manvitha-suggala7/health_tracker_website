@@ -1,0 +1,5 @@
+@import "tailwindcss";
+
+/* Base tweaks */
+html, body, #root { height: 100%; }
+body { @apply bg-blue-50 text-gray-900; }
